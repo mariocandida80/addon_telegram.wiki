@@ -13,16 +13,16 @@ Fatto ciò, <a href="https://t.me/get_id_bot">cliccate qui </a>per aprire il bot
 
 Ora andate in Home Assistant e aprite il file configuration.yaml e aggiungete le seguenti righe:<br>
 
-telegram_bot:
-  - platform: polling
-    api_key: chiave_API
-    allowed_chat_ids:
-      - chat_ID
+ telegram_bot:
+   - platform: polling
+     api_key: chiave_API
+     allowed_chat_ids:
+       - chat_ID
 
-notify:
-  - name: Marco
-    platform: telegram
-    chat_id: chat_ID
+ notify:
+   - name: Marco
+     platform: telegram
+     chat_id: chat_ID
 
 Sostituiti chiave_API e chat_ID con quelli che avete ottenuto prima.<br>
 Riavviate.
