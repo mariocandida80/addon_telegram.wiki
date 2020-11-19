@@ -24,6 +24,6 @@ Ora andate in Home Assistant e aprite il file configuration.yaml e aggiungete le
      platform: telegram
      chat_id: chat_ID
 
-Sostituiti chiave_API e chat_ID con quelli che avete ottenuto prima.<br>
+Sostituite chiave_API e chat_ID con quelli che avete ottenuto prima.<br>
 Riavviate.
 
